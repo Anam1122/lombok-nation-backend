@@ -1,0 +1,20 @@
+{
+    "name": "lombok/backend",
+    "description": "API Lombok Nation",
+    "type": "project",
+    "require": {
+        "ext-pdo": "*"
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Anam1122",
+            "email": "santrieelietz516@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
